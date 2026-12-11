@@ -4,6 +4,20 @@
 
 A tiny menu-bar app that snaps the front window into halves, corners and thirds with keyboard shortcuts — a native Apple silicon replacement for the discontinued, Intel-only Spectacle.
 
+## Download
+
+Requires **macOS 15 or later on an Apple silicon Mac** (M1 or newer).
+
+1. Download **Panes-0.1.zip** from the [latest release](https://github.com/Dsmywhh/Panes/releases/latest), unzip it, and drag **Panes.app** into **Applications**.
+2. **First launch.** Panes isn't signed with a paid Apple Developer ID yet, so macOS blocks it the first time ("Apple could not verify…"). Click **Done**, open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Panes, and confirm. You only need to do this once.
+   Prefer Terminal? This does the same:
+   ```bash
+   xattr -dr com.apple.quarantine /Applications/Panes.app
+   ```
+3. Panes asks for **Accessibility** permission (System Settings → Privacy & Security → Accessibility) — turn it on; macOS requires it to move other apps' windows.
+
+After updating to a new version you may have to allow it once more, for the same reason.
+
 ## Features
 
 - **Halves, quarters, thirds, full screen and center**
